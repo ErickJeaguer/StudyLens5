@@ -1,0 +1,51 @@
+STUDYLENS 5
+Términos y condiciones de uso  |  Beta pública
+Versión 1.0  ·  26 de diciembre de 2026
+
+1. Finalidad y alcance
+
+StudyLens es una herramienta independiente para Windows que permite organizar preguntas, practicar y revisar errores. Esta edición está destinada a personas adultas que deseen probarla. No representa a una institución educativa ni certifica conocimientos.
+
+Antes de utilizar la beta, lee estas condiciones y el aviso de privacidad. Si no estás de acuerdo, no la uses. Para consultas sobre estos términos, abre una consulta general en el repositorio sin publicar información personal.
+
+2. Permiso de uso de la beta
+
+En la medida de los derechos de que disponga, el titular permite a cada participante instalar y ejecutar esta versión sin cargo para estudio personal y evaluación del programa, conservar una copia de seguridad e informar de errores. Puedes consultar el código, descargarlo y compilarlo localmente con ese fin. Se mantienen los permisos que resulten de las condiciones de GitHub para repositorios públicos, incluidas las bifurcaciones dentro de la plataforma.
+
+Fuera de esos permisos, esta autorización no incluye volver a publicar el código, revender la aplicación, redistribuir el paquete ni presentar una modificación como oficial. Quedan a salvo los derechos que la ley conceda al usuario y las licencias aplicables a componentes de terceros. Cualquier publicación posterior con una licencia abierta se regirá por los permisos de esa licencia para la versión correspondiente.
+
+3. Nombre, identidad y materiales
+
+No presentes una copia, sitio o servicio como si procediera del proyecto o contara con su respaldo sin autorización. Este documento no concede derechos exclusivos sobre la denominación ni afirma que sea una marca registrada. Las referencias a productos de terceros indican compatibilidad y no implican patrocinio.
+
+Mantienes los derechos que te correspondan sobre tus aportes. Utiliza únicamente contenidos que puedas copiar y procesar. El acceso a un cuestionario no supone permiso para divulgarlo, incluirlo en un banco público o enviarlo a un proveedor externo.
+
+4. Integridad académica
+
+Usa StudyLens para estudiar y para prácticas autorizadas. Respeta las normas de tu institución y de la plataforma de origen. No emplees la lectura del navegador, las respuestas guardadas ni la IA durante evaluaciones en las que esas ayudas estén prohibidas. No intentes eludir controles de acceso ni consultar datos de otras personas.
+
+5. Servicios opcionales de Google
+
+El estudio local funciona sin una clave de API. Si utilizas Gemini, comprueba antes que tu finalidad, región, edad, tipo de cuenta y destinatarios cumplen las condiciones vigentes de Google. Google limita el uso de estas API a desarrolladores con fines profesionales o empresariales y excluye el uso de consumo. Exige tener al menos 18 años y prohíbe integrar los servicios en aplicaciones dirigidas a menores de 18 años o a las que probablemente accedan. La edad adulta por sí sola no basta. Para estudiar de forma personal, conserva el modo local.
+
+Usa solo credenciales autorizadas y revisa tu cuota y facturación. Las solicitudes pueden generar cargos de terceros. Nunca compartas claves, información personal, material reservado ni contenidos confidenciales. La disponibilidad, los modelos y los límites dependen del proveedor.
+
+6. Exactitud y decisiones
+
+Las respuestas de IA, los temas asignados y la extracción de texto pueden contener errores. Compara las soluciones con fuentes fiables antes de confirmarlas. Una respuesta confirmada indica que se guardó una opción como correcta. No implica una validación académica externa. El programa no garantiza una calificación, aprobación o resultado concreto.
+
+7. Privacidad, soporte y copias
+
+Consulta PRIVACIDAD.txt para identificar los archivos locales y los datos que pueden salir del equipo. Protege tu dispositivo y conserva copias de seguridad independientes antes de actualizar, importar o reinstalar. Al solicitar soporte, envía ejemplos inventados y elimina cualquier dato privado de las capturas.
+
+8. Funcionamiento y responsabilidad
+
+Esta versión está en pruebas y puede presentar interrupciones, incompatibilidades o pérdida de información. No se promete mantenimiento continuo ni disponibilidad de servicios externos. Dentro de los límites legales, el titular no asume responsabilidad por decisiones académicas tomadas exclusivamente a partir de sugerencias, por fallos de servicios ajenos a su control ni por usos contrarios a estas condiciones. Nada de lo anterior excluye obligaciones, garantías ni derechos irrenunciables reconocidos por la ley aplicable.
+
+9. Cambios y fin de uso
+
+Las versiones posteriores podrán incluir condiciones distintas, identificadas por fecha y versión. Puedes dejar de usar la beta en cualquier momento. Si deseas retirar tus datos del equipo, sigue las instrucciones del aviso de privacidad. Si alguna cláusula resulta inaplicable, las demás conservarán su efecto en cuanto lo permita la ley.
+
+Condiciones del proveedor
+https://ai.google.dev/gemini-api/terms
+https://developers.google.com/terms

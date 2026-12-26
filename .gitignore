@@ -1,0 +1,13 @@
+# Solo código y documentación.
+*
+!/.gitignore
+!/README.md
+!/LEEME.txt
+!/TERMINOS_Y_CONDICIONES.txt
+!/PRIVACIDAD.txt
+!/SECURITY.md
+!/src/
+!/src/*.cs
+!/src/Build.ps1
+!/src/app.manifest
+!/src/StudyLens.ico

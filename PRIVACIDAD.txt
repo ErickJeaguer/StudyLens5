@@ -1,0 +1,27 @@
+STUDYLENS 5  |  Privacidad y control de datos
+Beta pública  ·  26 de diciembre de 2026
+
+Qué se guarda
+
+• Datos\studylens.db contiene las preguntas, opciones, respuestas, explicaciones, favoritos y resultados de práctica. Los respaldos .bak pueden conservar datos anteriores. El banco y sus copias no están cifrados por StudyLens.
+• %LOCALAPPDATA%\StudyLens5\perfil.json guarda el nombre local, el tema, el modelo, el último resultado y, solo si eliges recordar la clave, una copia protegida mediante Windows para el usuario actual. Las distintas copias de StudyLens 5 de una misma cuenta pueden usar ese perfil. No compartas el archivo.
+• Si cargas una clave desde un TXT, el archivo original sigue existiendo. El programa tampoco borra el historial del portapapeles. No uses un equipo compartido para manejar credenciales.
+• Las exportaciones HTML y los respaldos manuales se guardan donde elijas. Si la carpeta está sincronizada con un servicio en la nube, revisa sus permisos y copias.
+
+Qué se transmite
+
+La aplicación no requiere una cuenta propia ni incluye un servicio de telemetría del proyecto. Cuando pulsas Leer de Chrome, intenta leer el texto visible de cuestionarios de Chrome mediante las funciones de accesibilidad de Windows. Comprueba el contenido obtenido antes de resolverlo.
+
+Con una clave configurada, Resolver puede consultar a Google cuando el banco no contiene una respuesta aprovechable. Consultar Gemini, Reintentar y Ver explicación también pueden enviar contenido. Las solicitudes incluyen la instrucción, el enunciado, las alternativas y, al pedir una explicación, la respuesta confirmada si existe. La clave autentica la solicitud. Probar conexión consulta el acceso al modelo sin enviar preguntas. Google puede recibir datos técnicos de conexión.
+
+En los servicios gratuitos Google puede emplear entradas y respuestas para mejorar sus productos y permitir su revisión humana, según las condiciones aplicables. No envíes datos personales, material confidencial, claves ni contenido de estudiantes. Revisa los requisitos de uso antes de activar la integración.
+https://ai.google.dev/gemini-api/terms
+https://policies.google.com/privacy
+
+Cómo retirar los datos
+
+Para dejar de usar Gemini, pulsa Quitar clave y Guardar cambios. Cierra todas las copias del programa. Si crees que la clave se filtró, revócala en el proveedor. Retirarla del perfil no invalida la credencial.
+
+Antes de eliminar nada, comprueba si quieres conservar un respaldo. Con el programa cerrado, puedes retirar el banco, los respaldos, las exportaciones y el perfil de las ubicaciones anteriores. Revisa también las copias sincronizadas. Eliminar archivos locales no retira datos ya enviados a terceros.
+
+Consulta SECURITY.md antes de informar de un problema. No adjuntes tu perfil ni tu banco. Comparte un ejemplo sin información real.

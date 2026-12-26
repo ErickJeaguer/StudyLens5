@@ -1,0 +1,51 @@
+STUDYLENS 5  |  Guía rápida para Windows 10 y 11
+Beta pública para adultos  ·  Diciembre de 2026
+
+¿Para qué sirve?
+
+Crea tu propio banco de preguntas, practica con opciones múltiples y vuelve a intentar lo que fallaste. Puedes estudiar sin conexión. El repositorio no incluye un banco personal ni credenciales. Si ya usaste StudyLens 5 en la misma cuenta de Windows, se puede recuperar el perfil anterior. Revisa Ajustes antes de empezar.
+
+PRIMERA PRÁCTICA EN DOS MINUTOS
+
+1. Descarga el código, lee los términos y el aviso de privacidad y sigue los pasos de compilación del README.md. Luego abre StudyLens5.exe en la carpeta del proyecto.
+
+2. En Ajustes elige Claro, Oscuro o Sistema. Puedes usar un alias. Para trabajar localmente, deja vacía la clave de Gemini. Si había una, pulsa Quitar clave y Guardar cambios.
+
+3. En Resolver, copia y pega estas cuatro líneas, incluido el resultado.
+
+¿Cuánto es 6 × 7?
+a. 36
+b. 42
+La respuesta correcta es: 42
+
+4. Pulsa Solo guardar. Abre Banco de preguntas y comprueba que esté confirmada la opción 42. La aplicación reconoce el texto de la respuesta aunque cambie de posición.
+
+5. Abre Simulador, elige Todas y pulsa Comenzar. Selecciona una opción y pulsa Comprobar. Si fallas, termina el intento y entra en Repaso para practicar de nuevo. Cuando aciertes, la pregunta saldrá de la lista de errores.
+
+CÓMO USAR CADA SECCIÓN
+
+Inicio
+Consulta el número de preguntas y retoma las últimas que guardaste.
+
+Resolver
+Escribe el enunciado y dos o cuatro opciones, una por línea, con letras consecutivas a., b., c. y d. También puedes escribir Verdadero y Falso en líneas separadas. Si conoces la solución, usa la última línea del ejemplo y copia el texto exacto de la opción, no solo la letra.
+
+Leer de Chrome intenta extraer una pregunta de un cuestionario visible. Utiliza solo material autorizado. Revisa que las fórmulas y las opciones estén completas. Si faltan imágenes o texto, usa Pegar texto y corrige el contenido antes de continuar. La aplicación no marca opciones en la página de origen.
+
+Solo guardar incorpora la pregunta sin consultar la IA. Resolver busca primero una respuesta local. Con una clave configurada puede enviar la pregunta y las opciones a Google si falta la respuesta. Ver explicación y Reintentar también pueden generar consultas y cargos. Consulta las restricciones del proveedor en los términos antes de usar esa función.
+
+Banco de preguntas
+Busca por texto o tema y marca favoritas. En Sin confirmar, revisa la solución con tus apuntes, pulsa Confirmar respuesta y elige la opción correcta. Para cambiarla, usa Corregir respuesta. Editar copia conserva el original. Exportar HTML crea un archivo de estudio que puedes leer con el navegador. Trátalo como información privada.
+
+Simulador y Repaso
+Solo se califican preguntas confirmadas. Si el simulador está vacío, confirma al menos una respuesta. La práctica en curso se pierde al cerrar la ventana, pero se conservan los resultados ya comprobados. Al reducir el ancho de la ventana, el menú se convierte en una barra de iconos.
+
+Estadísticas
+Los aciertos y errores proceden de tus prácticas locales. El consumo de Gemini corresponde a la sesión actual y depende de los datos informados por Google.
+
+RESPALDOS Y ACTUALIZACIONES
+
+En Ajustes, guarda un respaldo con un nombre nuevo antes de actualizar. Importar agrega preguntas nuevas sin sobrescribir las coincidentes. Para restaurar todo, cierra el programa, conserva aparte el banco actual y coloca el respaldo con el nombre studylens.db en la carpeta Datos junto al ejecutable. Evita mezclar versiones. La aplicación mantiene hasta cinco respaldos automáticos.
+
+Si algo falla, anota la versión, la sección, los pasos y el resultado esperado. Utiliza el ejemplo anterior para reproducir el problema sin compartir tus archivos.
+
